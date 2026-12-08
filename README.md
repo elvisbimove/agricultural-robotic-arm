@@ -38,7 +38,4 @@ The code is in [`robotic_arm.ino`](robotic_arm.ino).
 - **Power.** The servos draw significant current, so they need a supply separate from the Arduino.
 - **Autonomy.** The arm only goes where an operator steers it with the joysticks. Picking a fruit autonomously would require perception (a camera to detect and locate the target) and motion planning. This is the gap I want to address in my master's studies.
 
-## Documents
 
-- [Internship report (French)](docs/rapport_bras_robotique.pdf)
-- More photos in [`images/`](images/)
