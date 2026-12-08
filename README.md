@@ -5,7 +5,6 @@ Team project carried out during an academic internship at **General Invasion Sar
 
 **Team:** Elvis Yélian ADJAKOTAN, Tcha-Sousso Ferdinand ATI, Kévino DEDEGBE, Bion Trinité CODJIA
 
-![Robotic arm prototype](images/arm_prototype.jpg)
 
 ## Goal
 
